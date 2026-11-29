@@ -12,9 +12,9 @@ dependencies = [
     "sun-position-calculator (>=1.0.0,<2.0.0)",
     "dotenv (>=0.9.9,<0.10.0)",
     "seaborn (>=0.13.2,<0.14.0)",
-    "fastapi[standard] (>=0.163.2,<0.164.0)",
+    "fastapi[standard] (>=0.165.0,<0.166.0)",
     "jinja2 (>=3.1.6,<4.0.0)",
-    "redis (>=8.1.0,<8.2.0)",
+    "redis (>=8.2.0,<8.3.0)",
     "dacite (>=1.9.2,<2.0.0)"
 ]
 
